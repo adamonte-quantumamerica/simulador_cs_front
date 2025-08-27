@@ -60,7 +60,6 @@ const SimulationPage = () => {
   const simulationType = watch('simulation_type');
   const billCoveragePercentage = watch('bill_coverage_percentage');
   const monthlyBill = watch('monthly_bill_ars');
-  const investmentAmount = watch('investment_amount_usd');
   const tariffCategoryId = watch('tariff_category_id');
 
   // Check project access on component mount
@@ -736,7 +735,6 @@ Quisiera recibir asesoramiento comercial sobre esta simulación. ¡Gracias! 🙌
 // Simulation Results Component
 const SimulationResults = ({ result, project }) => {
   const { simulation, capacity_check } = result;
-  const navigate = useNavigate();
 
   const handleWhatsAppContact = () => {
     if (!project.commercial_whatsapp) {

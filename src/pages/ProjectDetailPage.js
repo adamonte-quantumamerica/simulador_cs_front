@@ -26,7 +26,6 @@ const ProjectDetailPage = () => {
   const [showPasswordModal, setShowPasswordModal] = useState(false);
   const [passwordInput, setPasswordInput] = useState('');
   const [limits, setLimits] = useState(null);
-  const [limitsLoading, setLimitsLoading] = useState(false);
   
   // Fetch project details
   const { data: project, isLoading, error } = useQuery(
@@ -102,7 +101,6 @@ const ProjectDetailPage = () => {
         return;
       }
 
-      setLimitsLoading(true);
       try {
         const response = await api.calculateLimits({
           monthly_bill_ars: monthlyBill,
@@ -117,8 +115,6 @@ const ProjectDetailPage = () => {
       } catch (error) {
         console.error('Error calculating limits:', error);
         setLimits(null);
-      } finally {
-        setLimitsLoading(false);
       }
     };
 
