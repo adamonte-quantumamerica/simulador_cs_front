@@ -22,11 +22,8 @@ const RegisterPage = () => {
   const {
     register,
     handleSubmit,
-    watch,
     formState: { errors },
   } = useForm();
-  
-  const password = watch('password');
   
   const onSubmit = async (data) => {
     try {

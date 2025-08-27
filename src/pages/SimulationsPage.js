@@ -1,10 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useQuery } from 'react-query';
 import { 
   HiOutlineChartBar,
-  HiOutlineMail,
   HiOutlineCalculator,
   HiOutlineCurrencyDollar,
   HiOutlineLightningBolt,
@@ -118,24 +117,6 @@ const SimulationsPage = () => {
       </div>
     );
   }
-  
-  const getSimulationTypeLabel = (type) => {
-    const labels = {
-      coverage: 'Por Cobertura',
-      panels: 'Por Paneles',
-      investment: 'Por Inversión',
-    };
-    return labels[type] || type;
-  };
-  
-  const getSimulationTypeIcon = (type) => {
-    const icons = {
-      coverage: HiOutlineChartBar,
-      panels: HiOutlineLightningBolt,
-      investment: HiOutlineCurrencyDollar,
-    };
-    return icons[type] || HiOutlineCalculator;
-  };
   
   return (
     <div className="min-h-screen relative py-8">
