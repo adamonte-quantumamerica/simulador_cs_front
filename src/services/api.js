@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create axios instance with base configuration
 const apiClient = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:8000/api/v1',
+  baseURL: process.env.REACT_APP_API_URL || 'https://simulador-cs-back.vercel.app/api/v1',
   timeout: 30000,
   headers: {
     'Content-Type': 'application/json',
@@ -48,7 +48,7 @@ apiClient.interceptors.response.use(
 
 // Create auth client for authentication endpoints (different base URL)
 const authClient = axios.create({
-  baseURL: process.env.REACT_APP_API_URL?.replace('/api/v1', '') || 'http://localhost:8000',
+  baseURL: process.env.REACT_APP_API_URL?.replace('/api/v1', '') || 'https://simulador-cs-back.vercel.app',
   timeout: 30000,
   headers: {
     'Content-Type': 'application/json',
