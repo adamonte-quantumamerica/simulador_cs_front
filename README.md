@@ -1,7 +1,7 @@
 # Simulador CS - Frontend
-
 Frontend React para la plataforma de simulación de inversiones en energía solar comunitaria.
-
+# Vercel cambios
+Mod 1 imagenes
 ## 🚀 Tecnologías
 
 - **React 18**: Biblioteca de UI
