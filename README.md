@@ -4,6 +4,8 @@ Frontend React para la plataforma de simulación de inversiones en energía sola
 Mod 1 imagenes
 ## 🚀 Tecnologías
 
+29/08/25
+
 - **React 18**: Biblioteca de UI
 - **Tailwind CSS**: Framework de estilos
 - **React Router**: Navegación SPA
